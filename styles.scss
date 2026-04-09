@@ -1,0 +1,24 @@
+// Declaring a mixin without parameters to reset list styles
+@mixin reset-list {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+
+//Declaring a mixin with parameters to create a button style
+@mixin border-radius($radius) {
+  -webkit-border-radius: $radius;
+     -moz-border-radius: $radius;
+          border-radius: $radius;
+}
+
+
+// Using the mixin to create a reset style for unordered lists and buttons with a specific border radius
+ul {
+  @include reset-list; // Using the mixin without parameters
+}
+
+.button {
+  @include border-radius(10px); // Using the mixin with a parameter
+}
